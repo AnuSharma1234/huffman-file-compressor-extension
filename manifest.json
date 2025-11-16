@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Huffman File Compressor",
+  "version": "1.0",
+  "description": "Compress and decompress files using Huffman coding",
+  "permissions": [],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png"
+  }
+}
